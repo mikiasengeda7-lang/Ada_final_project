@@ -1,6 +1,7 @@
 # Cancer history and hypertension: BRFSS 2023
 
-Code for a cross-sectional, survey-weighted analysis of the association between cancer history (including skin cancer) and hypertension
+Code for a cross-sectional, survey-weighted analysis of the association between cancer history (including skin cancer) and hypertension among U.S. adults, using the 2023 Behavioral Risk Factor Surveillance System (BRFSS).
+
 
 ## Study Objectives
 
@@ -11,9 +12,8 @@ Code for a cross-sectional, survey-weighted analysis of the association between 
 - Estimate crude and adjusted prevalence odds ratios (PORs)
   using survey-weighted logistic regression.
 - Assess effect modification by age, sex, and race/ethnicity.
-- Evaluate the robustness of findings through complete-case
-  sensitivity analysis. among U.S. adults, using the 2023 Behavioral Risk Factor Surveillance System (BRFSS).
-
+- Evaluate the robustness perform  complete-case
+  sensitivity analysis. 
 ## Data
 
 Download the 2023 (SAS transport format) from the [CDC BRFSS 2023 page](https://www.cdc.gov/brfss/annual_data/annual_2023.html) and save `LLCP2023.XPT` in a folder named `data_raw/`.
